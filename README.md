@@ -1,6 +1,6 @@
-# Diabetes_Prediction_System
-# Diabetes Risk Prediction System
 
+# Diabetes Risk Prediction System
+https://diabetespredictionsystem-6f3fyqyad9oqqrmmatnasq.streamlit.app/
 ## Project Overview
 
 The Diabetes Risk Prediction System is a machine learning project developed to predict whether a person is likely to have diabetes based on selected medical measurements.
